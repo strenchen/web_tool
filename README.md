@@ -15,7 +15,7 @@
 
 ## 在线预览
 
-- GitHub Pages:https://github.com/strenchen/web_tool https://strenchen.github.io/web_tool/
+- GitHub Pages:https://github.com/strenchen/web_tool
 - Vercel: https://web-tool-omega.vercel.app/
 - Cloudflare Pages: https://web-a55.pages.dev/
 
@@ -25,7 +25,7 @@
 
 1. 克隆项目到本地
 ```bash
-git clone https://github.com/geeeeeeeek/web_tool.git
+git clone https://github.com/strenchen/web_tool.git
 cd web_tool
 ```
 
