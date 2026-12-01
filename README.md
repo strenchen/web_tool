@@ -15,7 +15,7 @@
 
 ## 在线预览
 
-- GitHub Pages: https://geeeeeeeek.github.io/web_tool/
+- GitHub Pages:https://github.com/strenchen/web_tool https://strenchen.github.io/web_tool/
 - Vercel: https://web-tool-omega.vercel.app/
 - Cloudflare Pages: https://web-a55.pages.dev/
 
