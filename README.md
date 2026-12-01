@@ -16,7 +16,7 @@
 ## 在线预览
 
 - GitHub Pages:https://github.com/strenchen/web_tool
-- Vercel: https://web-tool-omega.vercel.app/
+- Vercel: https://webtool-wine.vercel.app/
 - Cloudflare Pages: https://web-a55.pages.dev/(更新中)
 
 ## 快速开始
